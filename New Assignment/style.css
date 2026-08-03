@@ -391,3 +391,284 @@ body{
     color:#d40000;
 
 }
+.offers{
+
+    display:flex;
+    gap:30px;
+    padding:80px;
+}
+
+.offer{
+
+    flex:1;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:40px;
+
+    color:white;
+
+}
+
+.red{
+
+    background:#d62828;
+
+}
+
+.dark{
+
+    background:#1f1f1f;
+
+}
+
+.offer img{
+
+    width:220px;
+
+}
+
+.offer h2{
+
+    font-size:34px;
+
+    margin:15px 0;
+
+}
+
+.offer p{
+
+    margin-bottom:20px;
+
+}
+
+.offer button{
+
+    border:none;
+
+    padding:14px 30px;
+
+    background:white;
+
+    color:#d62828;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+/* ================= PRODUCTS ================= */
+
+.products{
+
+    padding:80px;
+
+}
+
+.title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.title small{
+
+    color:#d62828;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.title h2{
+
+    font-size:42px;
+
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+}
+
+.product{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.product:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.product img{
+
+    width:180px;
+
+}
+
+.product h3{
+
+    margin-top:20px;
+
+}
+
+.product p{
+
+    margin:15px 0;
+
+    color:#d62828;
+
+    font-weight:700;
+
+    font-size:20px;
+
+}
+
+.product button{
+
+    border:none;
+
+    background:#d62828;
+
+    color:white;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+}
+.about{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px;
+
+    gap:80px;
+
+}
+
+.about-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.about-image img{
+
+    width:90%;
+
+}
+
+.about-text{
+
+    flex:1;
+
+}
+
+.about-text small{
+
+    color:#d62828;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.about-text h2{
+
+    font-size:46px;
+
+    margin:20px 0;
+
+}
+
+.about-text p{
+
+    color:#666;
+
+    line-height:30px;
+
+    margin-bottom:40px;
+
+}
+
+.stats{
+
+    display:flex;
+
+    gap:60px;
+
+    margin-bottom:40px;
+
+}
+
+.stats h3{
+
+    color:#d62828;
+
+    font-size:34px;
+
+}
+
+.stats span{
+
+    color:#777;
+
+}
+
+.about button{
+
+    border:none;
+
+    background:#d62828;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
